@@ -2,7 +2,7 @@ plugins {
     id 'com.android.application'
 }
 
-android {
+dependencies {\n    implementation 'androidx.webkit:webkit:1.12.1'\n}\n\nandroid {
     namespace 'com.scratchmobile.app'
     compileSdk 35
 
